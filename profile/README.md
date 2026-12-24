@@ -2,7 +2,7 @@
 
 [JDcard](https://www.vipcardjd.com/) is the custom card brand of **Hangzhou Gold Point Technology Co., Ltd.** In Hangzhou, China, we print PVC business cards, membership and physical gift cards, staff IDs and event badges for brands, print distributors and event teams.
 
-[Factory and processes](https://www.vipcardjd.com/factory) · [Artwork guide](https://www.vipcardjd.com/guides/pvc-card-artwork) · [Order templates](https://www.vipcardjd.com/guides/card-order-toolkit) · [Hugging Face](https://huggingface.co/JDcardOfficial)
+[Technical Resources](https://www.vipcardjd.com/technical-resources) · [Factory and processes](https://www.vipcardjd.com/factory) · [Artwork guide](https://www.vipcardjd.com/guides/pvc-card-artwork) · [Order templates](https://www.vipcardjd.com/guides/card-order-toolkit) · [Hugging Face](https://huggingface.co/JDcardOfficial)
 
 ## Find the right dataset
 
