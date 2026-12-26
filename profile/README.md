@@ -14,6 +14,14 @@ The [JDcard data repository](https://github.com/JDcardOfficial/jdcard-pvc-card-d
 | [Procurement Q&A](https://github.com/JDcardOfficial/jdcard-pvc-card-datasets/blob/main/jdcard-card-procurement-qa.md) | 36 | How do you check barcodes, match photos and plan a reorder? | [View rows](https://huggingface.co/datasets/hanson453/jdcard-card-procurement-qa) |
 | [Finish selection](https://github.com/JDcardOfficial/jdcard-pvc-card-datasets/blob/main/jdcard-pvc-card-finishes.md) | 21 | Which artwork layers and physical samples does a finish need? | [View rows](https://huggingface.co/datasets/hanson453/jdcard-pvc-card-finishes) |
 
+## Check membership card numbers before printing
+
+If the file says `000127` and the register reads `127`, compare the export, scanner output and checkout import before you approve the run. See **QA-014** in the procurement dataset.
+
+[Get the offline Excel checker](https://www.vipcardjd.com/technical-resources#card-number-check) · [See a 5,000-card order split across two designs](https://www.vipcardjd.com/products/membership-vip#card-number-check)
+
+Paste the ID and scan columns as text to preserve leading zeros. The workbook checks up to 5,000 current IDs for duplicates and compares them with up to 5,000 previously assigned IDs. Use fictional IDs in public examples and test a printed sample on the actual reader.
+
 ## Check a design before sending it to print
 
 For a **matte black J001 business card with a glossy logo**, start with the approved template. For the 88 × 51 mm trim, center the design on a 92 × 55 mm canvas. Put the gloss logo on a separate vector layer, then check the physical proof under angled light. The J001 stock does not support process CMYK printing. [See the business card guide](https://www.vipcardjd.com/products/business-cards).
